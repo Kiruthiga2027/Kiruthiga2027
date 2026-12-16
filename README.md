@@ -1,16 +1,120 @@
-## Hi there 👋
+# Hi, I'm Kiruthiga S! 👋
 
-<!--
-**Kiruthiga2027/Kiruthiga2027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Data Science Engineering Student | Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+I am a B.Tech Artificial Intelligence and Data Science student passionate about building intelligent, practical and data-driven solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring Machine Learning, Artificial Intelligence, Data Analytics and Software Development. I believe in learning by building projects and continuously improving my technical skills.
+
+- 🎓 B.Tech – Artificial Intelligence & Data Science (2023–2027)
+- 💻 Interested in AI/ML, Data Science and Software Engineering
+- 🌱 Currently strengthening Python, SQL, DSA and Machine Learning
+- 📍 Chennai, India
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Tools & Technologies**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+
+**Areas of Interest**
+
+- Artificial Intelligence & Machine Learning
+- Data Science & Analytics
+- Data Visualization
+- Software Development
+- UI/UX Design
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Early Alert – Breast Cancer Risk Prediction
+
+An AI-driven approach to personalized breast cancer risk assessment using blood biomarkers, clinical attributes and relevant risk factors.
+
+**Technologies:** Python, Machine Learning, SVM, Random Forest, XGBoost, SHAP, FastAPI.
+
+**Key Highlights:**
+- Stacking ensemble learning architecture.
+- Personalized risk probability estimation.
+- Explainable AI using SHAP.
+- Data preprocessing and model evaluation.
+
+[View Repository](https://github.com/Kiruthiga2027/Early-Alert)
+
+### 2. Movie Analytics Dashboard
+
+An interactive Power BI dashboard designed to explore movie-related data and generate meaningful analytical insights.
+
+**Technologies:** Power BI, Data Analytics, Data Visualization.
+
+**Key Highlights:**
+- Interactive dashboard visualizations.
+- Data-driven analysis.
+- KPI-based insights.
+
+[View Repository](https://github.com/Kiruthiga2027/Movie-Analytics-Dashboard)
+
+### 3. ShieldX – AI-Based Public Safety Concept
+
+A public safety-oriented concept focused on AI-assisted incident reporting and user interface design.
+
+**Tools:** Figma, UI/UX Design, Prototyping.
+
+[Explore Portfolio](https://sites.google.com/view/kiruthiga-portfolio/shieldx)
+
+---
+
+## 🏆 Achievements & Certifications
+
+
+- Participated in a 24-hour cybersecurity and deepfake hackathon.
+- Published Indian patent application as part of an academic innovation project.
+- Cisco – Data Science and Networking Basics.
+- IBM SkillsBuild – Think Beyond.
+- NPTEL and other technical learning certifications.
+
+---
+
+## 🎓 Education
+
+**B.Tech – Artificial Intelligence and Data Science**
+
+Sri Sairam College of Engineering | 2023–2027
+
+CGPA: 8.60
+
+---
+
+## 📊 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kiruthiga2027&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kiruthiga2027&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 🤝 Connect With Me
+
+- 🌐 Portfolio: [Visit My Portfolio](https://sites.google.com/view/kiruthiga-portfolio/shieldx)
+- 💻 GitHub: [Kiruthiga2027](https://github.com/Kiruthiga2027)
+- 💼 LinkedIn: Add your LinkedIn profile URL here.
+- 📧 Email: Add your professional email here.
+
+---
+
+⭐ *Always learning, building and exploring new possibilities through technology.*
