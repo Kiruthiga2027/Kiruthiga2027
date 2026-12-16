@@ -100,13 +100,39 @@ CGPA: 8.60
 
 ---
 
-## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kiruthiga2027&show_icons=true&theme=tokyonight&hide_border=true)
+## 📊 GitHub Overview
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kiruthiga2027&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Kiruthiga2027&show_icons=true&hide_rank=true&include_all_commits=true&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="GitHub statistics"
+  />
+</p>
 
----
+## 💻 Technologies I Work With
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,java,mysql,html,css,js,firebase,git,github,figma&theme=dark" alt="Technical skills" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-Data%20Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Google%20Colab-Development-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab" />
+</p>
+
+## 🌱 Currently Learning
+
+- Data Structures and Algorithms
+- Advanced Python and SQL
+- Machine Learning and Model Evaluation
+- Software Development and Problem Solving
+
+## 🎯 My Current Focus
+
+Building practical projects, improving coding skills, exploring AI/ML applications and contributing to meaningful software solutions.
+
 
 ## 🤝 Connect With Me
 
